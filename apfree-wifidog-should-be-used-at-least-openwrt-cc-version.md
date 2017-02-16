@@ -1,0 +1,1 @@
+some one report that apfree wifidog's mac related features were invalid, that because apfree wifidog used ipset's mac hash feature to implement mac related features. before openwrt cc version, ipset does not support mac hash, so u should not use apfree wifidog in openwrt version before cc. 
