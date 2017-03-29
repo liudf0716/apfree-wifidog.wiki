@@ -10,7 +10,7 @@
 
 4.用户携带token信息向wifidog发起认证请求，wifidog再向认证服务器发起请求，认证成功后授权，并将用户重定向到成功页面
 
-![IMG\_256](media/834d01cdf5a3d2a73bcd9f0f22fc043b.jpg)
+![IMG\_256](https://github.com/cooboyno111/kcptunbin/blob/master/3.png)
 
 **二. 保活和下线**
 
@@ -20,7 +20,7 @@
 
 3.当wifidog再次发起保活请求时，认证服务器会告诉它用户已下线，此时wifidog会将用户下线
 
-![IMG\_257](media/5df6a11580bb4e025acd91b1aae1fe69.jpg)
+![IMG\_257](https://github.com/cooboyno111/kcptunbin/blob/master/4.png)
 
 **三 基本协议**
 
