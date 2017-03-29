@@ -1,4 +1,4 @@
-<center>WIFIDOG认证流程</center >
+<center>WIFIDOG认证流程</center>
 
 **一. 用户上线**
 
